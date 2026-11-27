@@ -1,4 +1,4 @@
-# turn-block-Proj# Turn the Block
+# Turn the Block
 
 A 3D color-matching puzzle game built with Unity, where players rotate blocks to match colors, complete cubes, and solve an ever-resetting grid of 40 cubes.
 
