@@ -64,11 +64,6 @@ Turn-the-Block/
 ### Installation
 
 1. Clone the repository:
-
-   ```bash
-   git clone <repository-url>
-   ```
-
 2. Open Unity Hub.
 3. Select **Add Project from Disk**.
 4. Choose the cloned `Turn-the-Block` project folder.
